@@ -38,7 +38,7 @@ Wired networks commonly use Ethernet connections to transfer data between device
 - VLANs (Virtual Local Area Networks) are also widely used to separate network traffic. A company can place employee computers, servers, printers, and guest devices in different VLANs. This helps limit unnecessary communication between groups, although VLANs alone do not replace firewalls or access-control policies. Routing rules and firewall configurations can determine which VLANs are allowed to communicate.
 
 - Access Control Lists (ACLs) can restrict traffic based on information such as source and destination IP addresses, protocols, and ports. For example, a network administrator can configure rules to allow employee computers to reach a file server while preventing guest devices from accessing the same server. Switch port security can also limit which MAC addresses are allowed on a particular port, although this is not a complete defense against spoofing.
-<img width="301" height="479" alt="image" src="https://github.com/user-attachments/assets/9c1cc8d9-a5cb-4aba-9f19-af09d338f80f" />
+<img width="601" height="479" alt="image" src="https://github.com/user-attachments/assets/9c1cc8d9-a5cb-4aba-9f19-af09d338f80f" />
   (Reference from the CCNA course by Arash Deljoo on Udemy)
   
 - Encryption is another important part of wired security. Protocols such as TLS protect application data while it travels between systems, and IPsec can protect traffic at the IP layer. These methods are especially useful when sensitive information crosses networks that cannot be fully trusted. Physical security also matters: switches and routers should be kept in restricted areas, and unused Ethernet ports can be disabled to reduce opportunities for unauthorized connections.
