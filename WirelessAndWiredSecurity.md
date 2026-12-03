@@ -1,3 +1,9 @@
+This document covers network security, including:
+
+Network security, wireless and wired network security, WEP, WPA, WPA2, WPA3, TKIP, AES, CCMP, IEEE 802.11, IEEE 802.11i, Wi-Fi encryption and authentication, WPS, SSID, MAC address filtering, Ethernet security, IEEE 802.1X, RADIUS, VLANs, network segmentation, ACLs, switch port security, TLS, IPsec, firewalls, access control, network isolation, router and switch security, firmware updates, physical security, real-world corporate network implementation.
+
+---
+
 Network security is extremely important for preventing attacks, unauthorized access, and other issues that could damage networks, devices, and users. Therefore, it is essential to understand security methods—their functions, how they work, examples of them, why and how they improved and their overall importance. Devices connected to a network can exchange information that should not be accessible to unauthorized users, and that is the reason why we have many methods to use. Wireless and wired networks have different security risks, so they use different methods to protect data, control access, and prevent attacks.
 
 ## Wireless Security
@@ -32,7 +38,9 @@ Wired networks commonly use Ethernet connections to transfer data between device
 - VLANs (Virtual Local Area Networks) are also widely used to separate network traffic. A company can place employee computers, servers, printers, and guest devices in different VLANs. This helps limit unnecessary communication between groups, although VLANs alone do not replace firewalls or access-control policies. Routing rules and firewall configurations can determine which VLANs are allowed to communicate.
 
 - Access Control Lists (ACLs) can restrict traffic based on information such as source and destination IP addresses, protocols, and ports. For example, a network administrator can configure rules to allow employee computers to reach a file server while preventing guest devices from accessing the same server. Switch port security can also limit which MAC addresses are allowed on a particular port, although this is not a complete defense against spoofing.
-
+<img width="301" height="479" alt="image" src="https://github.com/user-attachments/assets/9c1cc8d9-a5cb-4aba-9f19-af09d338f80f" />
+  (Reference from the CCNA course by Arash Deljoo on Udemy)
+  
 - Encryption is another important part of wired security. Protocols such as TLS protect application data while it travels between systems, and IPsec can protect traffic at the IP layer. These methods are especially useful when sensitive information crosses networks that cannot be fully trusted. Physical security also matters: switches and routers should be kept in restricted areas, and unused Ethernet ports can be disabled to reduce opportunities for unauthorized connections.
 
   ## Real-Life Network Example
